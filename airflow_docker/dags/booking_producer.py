@@ -1,3 +1,4 @@
+import os
 import json
 import time
 import random
@@ -5,7 +6,7 @@ import pandas as pd
 from datetime import datetime, timedelta
 from kafka import KafkaProducer
 
-KAFKA_BROKER = "100.110.59.93:9092"
+KAFKA_BROKER = os.environ.get("KAFKA_BROKER", "localhost:9092")
 TOPIC_NAME = "room-booking"
 TIMETABLE_PATH = "/opt/airflow/data/timetable.csv"
 

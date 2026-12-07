@@ -1,1 +1,5 @@
 .idea/
+
+# SSH keys and secrets (never commit)
+airflow_docker/airflow_ssh/
+*.env

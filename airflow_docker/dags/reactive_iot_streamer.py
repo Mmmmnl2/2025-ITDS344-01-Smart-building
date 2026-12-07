@@ -8,7 +8,7 @@ from kafka import KafkaProducer
 from datetime import datetime
 
 # CONFIG
-KAFKA_BROKER = "100.110.59.93:9092"
+KAFKA_BROKER = os.environ.get("KAFKA_BROKER", "localhost:9092")
 TOPIC_IOT = 'iot-sensor'
 CSV_PATH = "/opt/airflow/data/bronze/raw_sensor_data.csv"
 TIMETABLE_PATH = "/opt/airflow/data/timetable.csv" # ใช้แค่เอา roomID

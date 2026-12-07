@@ -3,7 +3,7 @@ import os
 from kafka import KafkaConsumer
 
 # CONFIG
-KAFKA_BROKER = '100.110.59.93:9092'
+KAFKA_BROKER = os.environ.get('KAFKA_BROKER', 'localhost:9092')
 BRONZE_DIR = "/home/kanyanat/data/bronze"
 IOT_FILE = f"{BRONZE_DIR}/incoming_iot.csv"
 BOOK_FILE = f"{BRONZE_DIR}/incoming_booking.csv"

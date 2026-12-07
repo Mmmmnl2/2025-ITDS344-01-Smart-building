@@ -40,6 +40,6 @@ python /opt/airflow/dags/booking_producer.py
   ```
 2. เปิด Tunnel ssh เพื่อเชื่อมต่อ (แก้ปัญหา tailscale) **รันใน terminal ใหม่**
   ```
-  ssh -L 8501:localhost:8501 kanyanat@100.110.59.93
+  ssh -L 8501:localhost:8501 <user>@<server-ip>
   ```
 3. เข้าถึงผ่าน `http://localhost:8501/`
